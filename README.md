@@ -5,13 +5,13 @@
 ### The Lightweight, High-Performance Desktop Code Editor for PHP & Laravel Projects
 
 [![Release](https://img.shields.io/github/v/release/nobotech-labs/phpbox-releases?color=10b981&label=Release&logo=github)](https://github.com/nobotech-labs/phpbox-releases/releases/latest)
-[![Download .deb (Linux v1.0.33)](https://img.shields.io/badge/Direct%20Download-.deb%20(Linux%20v1.0.33)-E95420?logo=ubuntu&logoColor=white)](https://github.com/nobotech-labs/phpbox-releases/releases/download/v1.0.33/Phpbox_1.0.33_amd64.deb)
+[![Download .deb (Linux v1.0.38)](https://img.shields.io/badge/Direct%20Download-.deb%20(Linux%20v1.0.38)-E95420?logo=ubuntu&logoColor=white)](https://github.com/nobotech-labs/phpbox-releases/releases/download/v1.0.38/Phpbox_1.0.38_amd64.deb)
 [![Download .exe (Windows v1.0.38)](https://img.shields.io/badge/Direct%20Download-.exe%20(Windows%20v1.0.38)-0078D4?logo=windows&logoColor=white)](https://github.com/nobotech-labs/phpbox-releases/releases/download/v1.0.38/Phpbox_1.0.38_x64-setup.exe)
 [![Memory Footprint](https://img.shields.io/badge/Idle%20RAM-~150MB%20(Win)%20%7C%20~450MB%20(Linux)-06b6d4)](#-authentic-performance--hardware-benchmarks)
 [![Facebook](https://img.shields.io/badge/Facebook-Nobo%20Tech-1877F2?logo=facebook&logoColor=white)](https://www.facebook.com/NobotechLab)
 [![Publisher](https://img.shields.io/badge/Publisher-Nobo%20Tech-10b981)](https://nobotech.org)
 
-**[Official Website](https://nobotech.org/phpbox)** • **[Direct Windows v1.0.38 (.exe)](https://github.com/nobotech-labs/phpbox-releases/releases/download/v1.0.38/Phpbox_1.0.38_x64-setup.exe)** • **[Direct Linux v1.0.33 (.deb)](https://github.com/nobotech-labs/phpbox-releases/releases/download/v1.0.33/Phpbox_1.0.33_amd64.deb)** • **[Facebook Page](https://www.facebook.com/NobotechLab)** • **[Live Benchmarks](https://nobotech.org/benchmarks)**
+**[Official Website](https://nobotech.org/phpbox)** • **[Direct Windows v1.0.38 (.exe)](https://github.com/nobotech-labs/phpbox-releases/releases/download/v1.0.38/Phpbox_1.0.38_x64-setup.exe)** • **[Direct Linux v1.0.38 (.deb)](https://github.com/nobotech-labs/phpbox-releases/releases/download/v1.0.38/Phpbox_1.0.38_amd64.deb)** • **[Facebook Page](https://www.facebook.com/NobotechLab)** • **[Live Benchmarks](https://nobotech.org/benchmarks)**
 
 </div>
 
@@ -32,14 +32,14 @@ It delivers familiar, full-featured IDE workflows—including on-demand language
 
 ---
 
-## 📦 Official Binary Releases & Direct Downloads (Windows v1.0.38 · Linux v1.0.33)
+## 📦 Official Binary Releases & Direct Downloads (Windows v1.0.38 · Linux v1.0.38)
 
 Download official production packages directly for your operating system:
 
 | Operating System | Package Type | Architecture | Direct Download | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- | :--- |
 | 🪟 **Windows 10 / 11** (`v1.0.38`) | `.exe` (NSIS Installer) | 64-bit (`x64`) | [📥 **Download Windows v1.0.38 (.exe)**](https://github.com/nobotech-labs/phpbox-releases/releases/download/v1.0.38/Phpbox_1.0.38_x64-setup.exe) | `57198a9984c8e321ef853e6082dde5eacd26138f0f74d797735f3e714d2a9129` |
-| 🐧 **Linux (Ubuntu / Debian / Mint)** (`v1.0.33`) | `.deb` (Debian Package) | 64-bit (`amd64`) | [📥 **Download Linux v1.0.33 (.deb)**](https://github.com/nobotech-labs/phpbox-releases/releases/download/v1.0.33/Phpbox_1.0.33_amd64.deb) | `4588d41449c619dd77ed712493eaf78f97b67bfe65e952a4885229781ff70392` |
+| 🐧 **Linux (Ubuntu / Debian / Mint)** (`v1.0.38`) | `.deb` (Debian Package) | 64-bit (`amd64`) | [📥 **Download Linux v1.0.38 (.deb)**](https://github.com/nobotech-labs/phpbox-releases/releases/download/v1.0.38/Phpbox_1.0.38_amd64.deb) | `9f490d0a766bba60c4de0e80e4f16b974f150748977d925937d1432dfa4011d7` |
 
 > 🔗 For complete changelogs and previous versions, explore the [**Releases Hub**](https://github.com/nobotech-labs/phpbox-releases/releases).
 
@@ -54,10 +54,10 @@ You can download and install the official `.deb` package directly from your Linu
 #### Method 1: Using `wget`
 ```bash
 # 1. Direct download the latest .deb package
-wget https://github.com/nobotech-labs/phpbox-releases/releases/download/v1.0.33/Phpbox_1.0.33_amd64.deb
+wget https://github.com/nobotech-labs/phpbox-releases/releases/download/v1.0.38/Phpbox_1.0.38_amd64.deb
 
 # 2. Install Phpbox
-sudo dpkg -i Phpbox_1.0.33_amd64.deb
+sudo dpkg -i Phpbox_1.0.38_amd64.deb
 
 # 3. Resolve any desktop dependencies (e.g. WebKit2GTK) if prompted
 sudo apt-get install -f
@@ -69,10 +69,10 @@ phpbox
 #### Method 2: Using `curl`
 ```bash
 # 1. Direct download with curl
-curl -LO https://github.com/nobotech-labs/phpbox-releases/releases/download/v1.0.33/Phpbox_1.0.33_amd64.deb
+curl -LO https://github.com/nobotech-labs/phpbox-releases/releases/download/v1.0.38/Phpbox_1.0.38_amd64.deb
 
 # 2. Install with apt (auto-resolves dependencies)
-sudo apt install ./Phpbox_1.0.33_amd64.deb
+sudo apt install ./Phpbox_1.0.38_amd64.deb
 ```
 
 ---
@@ -136,8 +136,8 @@ Every official Phpbox binary package is verified and authenticated:
 
 **Linux (Bash):**
 ```bash
-sha256sum Phpbox_1.0.33_amd64.deb
-# Expected: 4588d41449c619dd77ed712493eaf78f97b67bfe65e952a4885229781ff70392  Phpbox_1.0.33_amd64.deb
+sha256sum Phpbox_1.0.38_amd64.deb
+# Expected: 9f490d0a766bba60c4de0e80e4f16b974f150748977d925937d1432dfa4011d7  Phpbox_1.0.38_amd64.deb
 ```
 
 **Windows (PowerShell):**
