@@ -1,6 +1,6 @@
 <div align="center">
 
-# Phpbox Desktop IDE
+# Phpbox IDE
 
 ### The Lightweight, High-Performance Desktop Code Editor for PHP & Laravel Projects
 
